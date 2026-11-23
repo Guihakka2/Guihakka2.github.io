@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kigenly · Expiry tracker</title>
+<meta name="description" content="Kigenly reminds you before food, medicine and anything with a date expires. No account, your list stays on your phone. English, Português, 日本語.">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+  :root { --bg: #F4F6F3; --card: #fff; --text: #16201B; --text2: rgba(22,32,27,.66); --brand: #2F7D5B; --brand12: rgba(47,125,91,.12); --line: rgba(22,32,27,.10); }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0E1411; --card: #18211C; --text: #E7EEE9; --text2: rgba(231,238,233,.66); --brand: #4FB487; --brand12: rgba(79,180,135,.14); --line: rgba(231,238,233,.12); } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+  nav a { padding: 8px 16px; border-radius: 999px; background: var(--card); color: var(--text); text-decoration: none; border: 1px solid var(--line); font-size: 15px; }
+  nav a.on { background: var(--text); color: var(--bg); border-color: var(--text); }
+  section[lang] { display: none; }
+  section[lang].on { display: block; }
+  .hero { display: flex; gap: 16px; align-items: center; margin: 8px 0 16px; }
+  .hero img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0; }
+  .tag { margin: 4px 0 0; color: var(--text2); }
+  .soon { display: inline-block; margin: 8px 0 24px; padding: 8px 16px; border-radius: 999px; background: var(--brand12); color: var(--brand); font-weight: 700; font-size: 15px; }
+  .shots { display: flex; gap: 12px; overflow-x: auto; padding: 4px 2px 16px; scroll-snap-type: x mandatory; }
+  .shots img { width: 220px; height: auto; border-radius: 24px; border: 1px solid var(--line); flex: none; scroll-snap-align: start; background: var(--card); }
+  .card { background: var(--card); border-radius: 24px; padding: 24px; margin: 16px 0; border: 1px solid var(--line); }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  h3 { font-size: 16px; margin: 16px 0 4px; }
+  p, li { color: var(--text2); }
+  ul { padding-left: 20px; margin: 8px 0 0; }
+  li { margin: 4px 0; }
+  .card > p:last-child { margin-bottom: 0; }
+  a { color: var(--brand); }
+  footer { color: var(--text2); font-size: 14px; text-align: center; margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#en" data-l="en">English</a><a href="#pt" data-l="pt">Português</a><a href="#ja" data-l="ja">日本語</a></nav>
+
+<section id="en" lang="en">
+  <div class="hero"><img src="img/icon.png" alt=""><div><h1>Kigenly</h1><p class="tag">Use food before it goes bad.</p></div></div>
+  <span class="soon">Coming soon to the App Store and Google Play</span>
+  <div class="shots">
+    <img src="img/en-home.webp" alt="Home: items sorted by what expires first" loading="lazy" width="480" height="1040">
+    <img src="img/en-item.webp" alt="Adding an item with its date and place" loading="lazy" width="480" height="1040">
+    <img src="img/en-shopping.webp" alt="Shopping list" loading="lazy" width="480" height="1040">
+    <img src="img/en-history.webp" alt="Monthly history chart" loading="lazy" width="480" height="1040">
+  </div>
+  <div class="card">
+    <h2>What it does</h2>
+    <ul>
+      <li>Sorts everything by what expires first, with a summary of what needs attention today</li>
+      <li>Reminds you before the date, on the days and at the time you choose</li>
+      <li>Tells apart "best before" (quality) and "use by" (safety) dates</li>
+      <li>Scan a barcode once and Kigenly remembers the product name</li>
+      <li>Fridge, freezer, pantry or anywhere else, plus search</li>
+      <li>Shopping list: add an item with one tap when it runs out</li>
+      <li>Counts the food you saved from waste. Light and dark mode</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Kigenly Pro</h2>
+    <p>An optional subscription. Everything above is free, with a small ad.</p>
+    <ul>
+      <li>Back up to iCloud Drive or Google Drive and restore on a new phone</li>
+      <li>Reminders per item: medicine 30 days before, milk 1 day before</li>
+      <li>Your own places, like Office or Medicine box</li>
+      <li>Monthly history of what you used and threw away</li>
+      <li>Export your list as a spreadsheet (CSV), and no ads</li>
+    </ul>
+  </div>
+  <div class="card" id="help-en">
+    <h2>Help</h2>
+    <h3>How do I move my list to a new phone?</h3>
+    <p>On the old phone: Settings → Back up now, and save the file to iCloud Drive, Google Drive or Files (Kigenly Pro). On the new phone: Settings → Restore a backup, and pick that file.</p>
+    <h3>How do I cancel Kigenly Pro?</h3>
+    <p>iPhone: Settings app → your name → Subscriptions → Kigenly. Android: Google Play → your profile → Payments &amp; subscriptions → Subscriptions → Kigenly. Deleting the app does not cancel the subscription.</p>
+    <h3>I bought Pro, but it doesn't show on my new phone.</h3>
+    <p>Open Kigenly Pro in Settings and tap "Restore purchases", signed in with the same Apple ID or Google account.</p>
+    <h3>I'm not getting reminders.</h3>
+    <p>Allow notifications for Kigenly in your phone's settings, then check the days and time in Kigenly's Settings.</p>
+    <h3>Is my list sent anywhere?</h3>
+    <p>No. There is no account, and your list is stored only on your phone. See the <a href="privacy/#en">privacy policy</a>.</p>
+  </div>
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Questions, problems or ideas: <a href="mailto:guihakka.apps@gmail.com">guihakka.apps@gmail.com</a></p>
+  </div>
+</section>
+
+<section id="pt" lang="pt-BR">
+  <div class="hero"><img src="img/icon.png" alt=""><div><h1>Kigenly</h1><p class="tag">Use tudo antes de vencer.</p></div></div>
+  <span class="soon">Em breve na App Store e no Google Play</span>
+  <div class="shots">
+    <img src="img/pt-home.webp" alt="Tela inicial: itens pelo que vence primeiro" loading="lazy" width="480" height="1040">
+    <img src="img/pt-item.webp" alt="Cadastro de item com data e lugar" loading="lazy" width="480" height="1040">
+    <img src="img/pt-shopping.webp" alt="Lista de compras" loading="lazy" width="480" height="1040">
+    <img src="img/pt-history.webp" alt="Gráfico do histórico mensal" loading="lazy" width="480" height="1040">
+  </div>
+  <div class="card">
+    <h2>O que ele faz</h2>
+    <ul>
+      <li>Organiza tudo pelo que vence primeiro, com um resumo do que precisa de atenção hoje</li>
+      <li>Avisa antes da data, nos dias e no horário que você escolher</li>
+      <li>Diferencia "melhor antes de" (qualidade) e "consumir até" (segurança)</li>
+      <li>Leia o código de barras uma vez e o Kigenly lembra o nome do produto</li>
+      <li>Geladeira, freezer, despensa ou outro lugar, com busca</li>
+      <li>Lista de compras: adicione um item com um toque quando acabar</li>
+      <li>Conta quanta comida você salvou do lixo. Modo claro e escuro</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Kigenly Pro</h2>
+    <p>Uma assinatura opcional. Tudo acima é grátis, com um anúncio pequeno.</p>
+    <ul>
+      <li>Backup no iCloud Drive ou Google Drive, para restaurar num celular novo</li>
+      <li>Lembrete por item: remédio 30 dias antes, leite 1 dia antes</li>
+      <li>Lugares próprios, como Escritório ou Caixa de remédios</li>
+      <li>Histórico mês a mês do que você usou e jogou fora</li>
+      <li>Exportar a lista como planilha (CSV), e sem anúncios</li>
+    </ul>
+  </div>
+  <div class="card" id="help-pt">
+    <h2>Ajuda</h2>
+    <h3>Como passo minha lista para um celular novo?</h3>
+    <p>No celular antigo: Configurações → Fazer backup agora, e salve o arquivo no iCloud Drive, Google Drive ou Arquivos (Kigenly Pro). No celular novo: Configurações → Restaurar um backup, e escolha o arquivo.</p>
+    <h3>Como cancelo o Kigenly Pro?</h3>
+    <p>iPhone: app Ajustes → seu nome → Assinaturas → Kigenly. Android: Google Play → seu perfil → Pagamentos e assinaturas → Assinaturas → Kigenly. Apagar o app não cancela a assinatura.</p>
+    <h3>Comprei o Pro, mas ele não aparece no celular novo.</h3>
+    <p>Abra o Kigenly Pro em Configurações e toque em "Restaurar compras", usando o mesmo ID Apple ou a mesma conta Google.</p>
+    <h3>Não estou recebendo os lembretes.</h3>
+    <p>Permita as notificações do Kigenly nos ajustes do celular e confira os dias e o horário nas Configurações do Kigenly.</p>
+    <h3>Minha lista é enviada para algum lugar?</h3>
+    <p>Não. Não existe conta, e a lista fica guardada só no seu celular. Veja a <a href="privacy/#pt">política de privacidade</a>.</p>
+  </div>
+  <div class="card">
+    <h2>Contato</h2>
+    <p>Dúvidas, problemas ou ideias: <a href="mailto:guihakka.apps@gmail.com">guihakka.apps@gmail.com</a></p>
+  </div>
+</section>
+
+<section id="ja" lang="ja">
+  <div class="hero"><img src="img/icon.png" alt=""><div><h1>Kigenly</h1><p class="tag">期限が切れる前に、使い切ろう。</p></div></div>
+  <span class="soon">App Store・Google Play で近日公開</span>
+  <div class="shots">
+    <img src="img/ja-home.webp" alt="ホーム：期限が近い順に表示" loading="lazy" width="480" height="1040">
+    <img src="img/ja-item.webp" alt="日付と保管場所を選んで登録" loading="lazy" width="480" height="1040">
+    <img src="img/ja-shopping.webp" alt="買い物リスト" loading="lazy" width="480" height="1040">
+    <img src="img/ja-history.webp" alt="月ごとの履歴グラフ" loading="lazy" width="480" height="1040">
+  </div>
+  <div class="card">
+    <h2>できること</h2>
+    <ul>
+      <li>期限が近い順に並べ、今日チェックが必要なものをひと目で表示</li>
+      <li>選んだ日数と時刻に、期限前にお知らせ</li>
+      <li>「賞味期限」（品質）と「消費期限」（安全）を区別</li>
+      <li>バーコードを一度読み取れば、次から商品名を自動入力</li>
+      <li>冷蔵・冷凍・常温などの保管場所と検索</li>
+      <li>買い物リスト：使い切ったらワンタップで追加</li>
+      <li>食品ロスを減らせた数を記録。ライト・ダークモード対応</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Kigenly Pro</h2>
+    <p>任意のサブスクリプションです。上の機能はすべて無料（小さな広告あり）で使えます。</p>
+    <ul>
+      <li>iCloud DriveやGoogleドライブにバックアップし、新しい端末で復元</li>
+      <li>品目ごとの通知：薬は30日前、牛乳は1日前など</li>
+      <li>「職場」「薬箱」など自分の保管場所を追加</li>
+      <li>使い切った数と捨てた数を月ごとのグラフで確認</li>
+      <li>リストをCSVで書き出し、広告なし</li>
+    </ul>
+  </div>
+  <div class="card" id="help-ja">
+    <h2>ヘルプ</h2>
+    <h3>新しい端末にリストを移すには？</h3>
+    <p>古い端末で「設定」→「今すぐバックアップ」を選び、ファイルを iCloud Drive、Googleドライブ、「ファイル」などに保存します（Kigenly Pro）。新しい端末で「設定」→「バックアップから復元」を選び、そのファイルを選びます。</p>
+    <h3>Kigenly Pro を解約するには？</h3>
+    <p>iPhone：「設定」アプリ → ユーザー名 → サブスクリプション → Kigenly。Android：Google Play → プロフィール → お支払いと定期購入 → 定期購入 → Kigenly。アプリを削除しても解約にはなりません。</p>
+    <h3>Pro を購入したのに、新しい端末で有効になりません。</h3>
+    <p>「設定」から Kigenly Pro を開き、「購入を復元」をタップしてください。同じ Apple ID または Google アカウントでサインインしている必要があります。</p>
+    <h3>お知らせが届きません。</h3>
+    <p>端末の設定で Kigenly の通知を許可し、Kigenly の「設定」でお知らせの日数と時刻を確認してください。</p>
+    <h3>リストはどこかに送信されますか？</h3>
+    <p>いいえ。アカウントは不要で、リストは端末の中だけに保存されます。詳しくは<a href="privacy/#ja">プライバシーポリシー</a>をご覧ください。</p>
+  </div>
+  <div class="card">
+    <h2>お問い合わせ</h2>
+    <p>ご質問・不具合・ご要望：<a href="mailto:guihakka.apps@gmail.com">guihakka.apps@gmail.com</a></p>
+  </div>
+</section>
+
+<footer>© 2026 Guihakka · <a href="../">guihakka2.github.io</a> · <a href="privacy/">Privacy Policy</a></footer>
+</main>
+<script>
+  // Show one language: the one in the link (#pt), else the browser's, else English.
+  const langs = ['en', 'pt', 'ja'];
+  const pick = () => {
+    const h = location.hash.slice(1).split('-').pop();
+    if (langs.includes(h)) return h;
+    const b = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    return langs.includes(b) ? b : 'en';
+  };
+  const show = () => {
+    const l = pick();
+    document.querySelectorAll('section[lang]').forEach((s) => s.classList.toggle('on', s.id === l));
+    document.querySelectorAll('nav a').forEach((a) => a.classList.toggle('on', a.dataset.l === l));
+    document.documentElement.lang = l === 'pt' ? 'pt-BR' : l;
+  };
+  window.addEventListener('hashchange', show);
+  show();
+</script>
+<noscript><style>section[lang] { display: block; }</style></noscript>
+</body>
+</html>
